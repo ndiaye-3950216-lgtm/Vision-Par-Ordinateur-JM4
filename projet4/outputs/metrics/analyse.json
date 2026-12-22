@@ -1,0 +1,180 @@
+{
+  "cnn_principal": "cnn_f100_noaug",
+  "paires_difficiles": {
+    "classical": [
+      [
+        "Chemise",
+        "T-shirt/top",
+        127
+      ],
+      [
+        "T-shirt/top",
+        "Chemise",
+        102
+      ],
+      [
+        "Pull",
+        "Manteau",
+        101
+      ],
+      [
+        "Chemise",
+        "Manteau",
+        83
+      ],
+      [
+        "Manteau",
+        "Pull",
+        77
+      ]
+    ],
+    "cnn": [
+      [
+        "Chemise",
+        "T-shirt/top",
+        113
+      ],
+      [
+        "T-shirt/top",
+        "Chemise",
+        89
+      ],
+      [
+        "Chemise",
+        "Manteau",
+        73
+      ],
+      [
+        "Chemise",
+        "Pull",
+        60
+      ],
+      [
+        "Manteau",
+        "Chemise",
+        58
+      ]
+    ]
+  },
+  "f1_par_classe": {
+    "classical": [
+      0.8346534653465346,
+      0.9742033383915023,
+      0.8050632911392405,
+      0.8910891089108911,
+      0.8035363457760314,
+      0.9663147310206134,
+      0.6907426246185148,
+      0.9489846458642892,
+      0.9830339321357285,
+      0.9679037111334002
+    ],
+    "cnn": [
+      0.8628230616302187,
+      0.9839034205231388,
+      0.8651070184171229,
+      0.91,
+      0.8577055637616937,
+      0.9804511278195489,
+      0.7374358974358974,
+      0.9634387351778656,
+      0.9835411471321696,
+      0.9707955689828801
+    ]
+  },
+  "echecs": [
+    {
+      "idx": 3084,
+      "reel": "Manteau",
+      "cnn": "Robe",
+      "confiance_cnn": 0.9995610117912292,
+      "svm": "Robe"
+    },
+    {
+      "idx": 2914,
+      "reel": "Basket",
+      "cnn": "Bottine",
+      "confiance_cnn": 0.9992867112159729,
+      "svm": "Bottine"
+    },
+    {
+      "idx": 23,
+      "reel": "Bottine",
+      "cnn": "Sandale",
+      "confiance_cnn": 0.9991598129272461,
+      "svm": "Sandale"
+    },
+    {
+      "idx": 787,
+      "reel": "Pantalon",
+      "cnn": "Robe",
+      "confiance_cnn": 0.9981673955917358,
+      "svm": "Robe"
+    },
+    {
+      "idx": 4782,
+      "reel": "Basket",
+      "cnn": "Sandale",
+      "confiance_cnn": 0.9978959560394287,
+      "svm": "Basket"
+    },
+    {
+      "idx": 3880,
+      "reel": "Pull",
+      "cnn": "Pantalon",
+      "confiance_cnn": 0.9972902536392212,
+      "svm": "Robe"
+    },
+    {
+      "idx": 3531,
+      "reel": "T-shirt/top",
+      "cnn": "Robe",
+      "confiance_cnn": 0.996320366859436,
+      "svm": "Robe"
+    },
+    {
+      "idx": 5077,
+      "reel": "Bottine",
+      "cnn": "Basket",
+      "confiance_cnn": 0.9960987567901611,
+      "svm": "Basket"
+    }
+  ],
+  "robustesse": [
+    {
+      "perturbation": "aucune",
+      "svm_accuracy": 0.8905,
+      "svm_macro_f1": 0.8922788185727244,
+      "cnn_accuracy": 0.92,
+      "cnn_macro_f1": 0.9210170044969359
+    },
+    {
+      "perturbation": "bruit gaussien",
+      "svm_accuracy": 0.338,
+      "svm_macro_f1": 0.3068446924026063,
+      "cnn_accuracy": 0.705,
+      "cnn_macro_f1": 0.7162393431644222
+    },
+    {
+      "perturbation": "flou",
+      "svm_accuracy": 0.4935,
+      "svm_macro_f1": 0.452200419319977,
+      "cnn_accuracy": 0.7325,
+      "cnn_macro_f1": 0.7095386524447519
+    },
+    {
+      "perturbation": "rotation",
+      "svm_accuracy": 0.6345,
+      "svm_macro_f1": 0.6221741738535719,
+      "cnn_accuracy": 0.7225,
+      "cnn_macro_f1": 0.7275439497966321
+    },
+    {
+      "perturbation": "contraste",
+      "svm_accuracy": 0.8205,
+      "svm_macro_f1": 0.8154715066259014,
+      "cnn_accuracy": 0.7355,
+      "cnn_macro_f1": 0.7124785208031778
+    }
+  ]
+}

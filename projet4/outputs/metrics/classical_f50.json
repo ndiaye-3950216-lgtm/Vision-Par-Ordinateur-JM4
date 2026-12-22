@@ -1,0 +1,14 @@
+{
+  "method": "HOG+LBP+SVM",
+  "fraction": 0.5,
+  "n_train": 25000,
+  "C": 10,
+  "val_accuracy": 0.891,
+  "val_macro_f1": 0.8910612964740883,
+  "test_accuracy": 0.8796,
+  "test_macro_f1": 0.8795709472842308,
+  "train_time_s": 25.7,
+  "latency_ms": 4.62,
+  "n_support_vectors": 11594,
+  "n_features": 364
+}

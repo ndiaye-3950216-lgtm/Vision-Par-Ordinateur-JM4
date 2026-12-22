@@ -1,0 +1,42 @@
+[
+  {
+    "classifieur": "Régression logistique",
+    "fraction": 0.25,
+    "split": "validation",
+    "accuracy": 0.842,
+    "macro_f1": 0.8412803126006793,
+    "fit_s": 1.7
+  },
+  {
+    "classifieur": "SVM linéaire",
+    "fraction": 0.25,
+    "split": "validation",
+    "accuracy": 0.8506,
+    "macro_f1": 0.8489717442637656,
+    "fit_s": 10.1
+  },
+  {
+    "classifieur": "k-NN (k=5)",
+    "fraction": 0.25,
+    "split": "validation",
+    "accuracy": 0.8225,
+    "macro_f1": 0.821287858040105,
+    "fit_s": 0.0
+  },
+  {
+    "classifieur": "Random Forest (200)",
+    "fraction": 0.25,
+    "split": "validation",
+    "accuracy": 0.8385,
+    "macro_f1": 0.8374932971695419,
+    "fit_s": 24.1
+  },
+  {
+    "classifieur": "SVM RBF (C=10)",
+    "fraction": 0.25,
+    "split": "validation",
+    "accuracy": 0.8797,
+    "macro_f1": 0.879673078335468,
+    "fit_s": 9.2
+  }
+]

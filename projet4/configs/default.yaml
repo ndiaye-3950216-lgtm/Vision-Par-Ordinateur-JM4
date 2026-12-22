@@ -1,0 +1,27 @@
+# Configuration par défaut du projet (toutes les expériences lisent ce fichier)
+seed: 42
+data_dir: data
+out_dir: outputs
+dataset:
+  name: Fashion-MNIST
+  val_size: 10000          # pris dans les 60 000 images d'apprentissage (stratifié)
+  fractions: [0.10, 0.25, 0.50, 1.00]   # protocole « faibles données » (sous-ensembles emboîtés)
+classical:
+  hog: {orientations: 9, pixels_per_cell: 7, cells_per_block: 2}
+  lbp: {P: 8, R: 1, method: uniform, grid: 2}
+  pca_components: null   # PCA désactivée (testée à 100 composantes : -1,2 pt de précision sur la validation)
+  svm_grid: {C: [1, 10], gamma: [scale]}
+cnn:
+  width: 16
+  depth: 3
+  dropout: 0.3
+  batchnorm: true
+  epochs: 10
+  batch_size: 128
+  lr: 0.001
+  weight_decay: 0.0001
+robustness:
+  gaussian_noise_std: 0.15
+  blur_sigma: 1.0
+  rotation_deg: 15
+  contrast_factor: 0.5

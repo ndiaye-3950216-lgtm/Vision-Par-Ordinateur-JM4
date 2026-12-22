@@ -1,0 +1,13 @@
+torch>=2.2
+torchvision>=0.17
+numpy
+scikit-learn>=1.3
+scikit-image>=0.22
+matplotlib
+pandas
+pyyaml
+joblib
+streamlit
+pillow
+reportlab
+nbformat
